@@ -1,28 +1,28 @@
 NUMBERS3 Evolution Engine v6 Structural Diversity
 ================================================================================================
-実験: exp-0099185-f8369a57d19b / generated=2026-11-29T18:40:23+09:00
+実験: exp-0099212-3074c1ec1672 / generated=2026-11-29T19:10:32+09:00
 Champion(before): champ-93e379335cc8
-Challenger: chal-f8369a57d19b
+Challenger: chal-3074c1ec1672
 判定: REJECTED
 理由: rejected: v5 rolling7/regime-stability/alpha-spending threshold not met
 search=structural / meta=v6_stability_meta_lcb / candidate_pool=192
-meta predicted NLL=6.908854231988172 / uncertainty=0.0004653094836569366
+meta predicted NLL=6.909342409929501 / uncertainty=0.0004970100968961212
 
 Rolling 7-fold development（昇格判定に使用）
 ------------------------------------------------------------------------------------------------
 Champion Exact NLL : 6.90980474
-Challenger Exact NLL: 6.90666276
-改善量: +0.00314198
-fold勝利数: 5/7 / 最大fold悪化: 0.00162411
-paired bootstrap P(Challenger better): 96.9167%
+Challenger Exact NLL: 6.90600869
+改善量: +0.00379604
+fold勝利数: 3/7 / 最大fold悪化: 0.00377007
+paired bootstrap P(Challenger better): 93.1667%
 必要bootstrap閾値: 99.7500%
 確認seed実行: False / pass=False
 
 Final audit holdout（報告専用・昇格判定には不使用）
 ------------------------------------------------------------------------------------------------
 Champion Exact NLL : 6.91084798
-Challenger Exact NLL: 6.90876750
-差: +0.00208048
+Challenger Exact NLL: 6.90920149
+差: +0.00164650
 
 現在のPrimary Champion
 ------------------------------------------------------------------------------------------------
@@ -38,12 +38,12 @@ pool_id=pool-90c3165cf721 / members=1
 
 期間安定性ゲート（昇格判定に使用）
 ------------------------------------------------------------------------------------------------
-7-fold勝利条件: 5/7 (必要=5)
-early / middle / recent 改善量: +0.00101929 / +0.00278627 / +0.00668174
+7-fold勝利条件: 3/7 (必要=5)
+early / middle / recent 改善量: +0.00097335 / +0.00382858 / +0.00799754
 regime勝利数: 3/3
-recent regime改善量: +0.00668174
+recent regime改善量: +0.00799754
 worst regime regression: 0.00000000
-fold improvement std: 0.00434054
+fold improvement std: 0.00704448
 Meta-search objective: development NLL + worst-fold penalty + fold-loss penalty
 目的: 一部期間だけ強い候補ではなく、時系列区間をまたいで安定する候補を優先する。
 
