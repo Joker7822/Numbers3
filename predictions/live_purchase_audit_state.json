@@ -1,8 +1,9 @@
 {
-  "scored_draws": 70,
+  "scored_draws": 71,
   "missing_issues": [
     7059,
-    7103
+    7103,
+    7128
   ],
   "reporting_version": "canonical-live-v2",
   "purchase_txt": "predictions/live_purchase_scoreboard.txt",
