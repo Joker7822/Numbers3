@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T04:06:58+09:00",
+  "generated_at": "2026-12-07T10:53:29+09:00",
   "dataset_fingerprint": "57c2d18a2f84293f4e3b",
   "champion_id": "champ-93e379335cc8",
   "generation": 3,
@@ -50,9 +50,9 @@
     "mini20_rate": 0.10559662090813093
   },
   "best_selection_exact_nll": 6.912947945608111,
-  "improvement_vs_previous_best": 1.7743693591754095e-05,
-  "improved_best": true,
-  "stagnation_count": 0,
+  "improvement_vs_previous_best": 0.0,
+  "improved_best": false,
+  "stagnation_count": 1,
   "replay_version": "v4-champion-pool-text-v1",
   "skipped": false,
   "text_report": {
