@@ -22,9 +22,9 @@
       "logreg": 2.450042695436844,
       "extra_trees": 2.3110242568948736
     },
-    "ensemble_logloss": 2.3045966349480933,
+    "ensemble_logloss": 2.3045966349480937,
     "uniform_logloss": 2.302585092994046,
-    "logloss_improvement_vs_uniform": -0.002011541954047402,
+    "logloss_improvement_vs_uniform": -0.0020115419540478463,
     "exact_nll": 6.913209806129622,
     "uniform_exact_nll": 6.907755278982137,
     "exact_nll_improvement_vs_uniform": -0.0054545271474850665,
@@ -48,7 +48,7 @@
     {
       "rank": 3,
       "number": "614",
-      "probability": 0.0018490901966607583
+      "probability": 0.0018490901966607585
     },
     {
       "rank": 4,
@@ -103,7 +103,7 @@
     {
       "rank": 14,
       "number": "214",
-      "probability": 0.0016118328103795663
+      "probability": 0.0016118328103795665
     },
     {
       "rank": 15,
@@ -148,5 +148,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-07T04:04:59+09:00"
+  "updated_at": "2026-12-07T10:51:21+09:00"
 }
