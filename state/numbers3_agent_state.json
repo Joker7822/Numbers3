@@ -38,82 +38,82 @@
     {
       "rank": 1,
       "number": "613",
-      "probability": 0.00186592858114057
+      "probability": 0.0018659285811405692
     },
     {
       "rank": 2,
       "number": "213",
-      "probability": 0.0016913291917728024
+      "probability": 0.0016913291917728022
     },
     {
       "rank": 3,
       "number": "113",
-      "probability": 0.0016737468517240227
+      "probability": 0.0016737468517240225
     },
     {
       "rank": 4,
       "number": "413",
-      "probability": 0.0016421940950686034
+      "probability": 0.0016421940950686032
     },
     {
       "rank": 5,
       "number": "663",
-      "probability": 0.0016137671673614156
+      "probability": 0.0016137671673614152
     },
     {
       "rank": 6,
       "number": "633",
-      "probability": 0.001561270574678891
+      "probability": 0.0015612705746788906
     },
     {
       "rank": 7,
       "number": "653",
-      "probability": 0.0015559469002630563
+      "probability": 0.0015559469002630558
     },
     {
       "rank": 8,
       "number": "713",
-      "probability": 0.001554946663131118
+      "probability": 0.0015549466631311177
     },
     {
       "rank": 9,
       "number": "615",
-      "probability": 0.0015204811582259872
+      "probability": 0.001520481158225987
     },
     {
       "rank": 10,
       "number": "683",
-      "probability": 0.001507088551614334
+      "probability": 0.0015070885516143336
     },
     {
       "rank": 11,
       "number": "513",
-      "probability": 0.0014949956830952623
+      "probability": 0.001494995683095262
     },
     {
       "rank": 12,
       "number": "619",
-      "probability": 0.001490133782428136
+      "probability": 0.0014901337824281356
     },
     {
       "rank": 13,
       "number": "673",
-      "probability": 0.001486487718600816
+      "probability": 0.0014864877186008157
     },
     {
       "rank": 14,
       "number": "013",
-      "probability": 0.0014841877640512325
+      "probability": 0.0014841877640512323
     },
     {
       "rank": 15,
       "number": "263",
-      "probability": 0.0014714002310485435
+      "probability": 0.0014714002310485432
     },
     {
       "rank": 16,
       "number": "163",
-      "probability": 0.0014570637325360353
+      "probability": 0.001457063732536035
     },
     {
       "rank": 17,
@@ -123,17 +123,17 @@
     {
       "rank": 18,
       "number": "813",
-      "probability": 0.0014406147860450262
+      "probability": 0.001440614786045026
     },
     {
       "rank": 19,
       "number": "463",
-      "probability": 0.0014313358688045317
+      "probability": 0.0014313358688045315
     },
     {
       "rank": 20,
       "number": "233",
-      "probability": 0.0014256139987412323
+      "probability": 0.0014256139987412321
     }
   ],
   "champion_pool": {
@@ -148,5 +148,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-09T07:15:20+09:00"
+  "updated_at": "2026-12-09T13:41:19+09:00"
 }
