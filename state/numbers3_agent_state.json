@@ -22,9 +22,9 @@
       "logreg": 2.449690571812246,
       "extra_trees": 2.3071428744204012
     },
-    "ensemble_logloss": 2.304447370979753,
+    "ensemble_logloss": 2.3044473709797533,
     "uniform_logloss": 2.302585092994046,
-    "logloss_improvement_vs_uniform": -0.0018622779857069283,
+    "logloss_improvement_vs_uniform": -0.0018622779857073724,
     "exact_nll": 6.912647388572976,
     "uniform_exact_nll": 6.907755278982137,
     "exact_nll_improvement_vs_uniform": -0.004892109590839411,
@@ -43,7 +43,7 @@
     {
       "rank": 2,
       "number": "663",
-      "probability": 0.0020126705698473536
+      "probability": 0.002012670569847353
     },
     {
       "rank": 3,
@@ -53,7 +53,7 @@
     {
       "rank": 4,
       "number": "613",
-      "probability": 0.0019504121667622669
+      "probability": 0.0019504121667622666
     },
     {
       "rank": 5,
@@ -63,17 +63,17 @@
     {
       "rank": 6,
       "number": "633",
-      "probability": 0.001853413443909071
+      "probability": 0.0018534134439090707
     },
     {
       "rank": 7,
       "number": "163",
-      "probability": 0.0018241297255889024
+      "probability": 0.0018241297255889026
     },
     {
       "rank": 8,
       "number": "113",
-      "probability": 0.0017696312750763246
+      "probability": 0.0017696312750763248
     },
     {
       "rank": 9,
@@ -83,7 +83,7 @@
     {
       "rank": 10,
       "number": "683",
-      "probability": 0.001711825493554491
+      "probability": 0.0017118254935544908
     },
     {
       "rank": 11,
@@ -103,7 +103,7 @@
     {
       "rank": 14,
       "number": "673",
-      "probability": 0.0016418194853530786
+      "probability": 0.0016418194853530783
     },
     {
       "rank": 15,
@@ -113,17 +113,17 @@
     {
       "rank": 16,
       "number": "213",
-      "probability": 0.0016251603963923463
+      "probability": 0.0016251603963923465
     },
     {
       "rank": 17,
       "number": "703",
-      "probability": 0.0015966239418201814
+      "probability": 0.0015966239418201812
     },
     {
       "rank": 18,
       "number": "603",
-      "probability": 0.001589147629751759
+      "probability": 0.0015891476297517585
     },
     {
       "rank": 19,
@@ -148,5 +148,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-10T10:20:13+09:00"
+  "updated_at": "2026-12-10T17:49:52+09:00"
 }
