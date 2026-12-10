@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:22:48+09:00",
+  "generated_at": "2026-12-10T17:52:23+09:00",
   "dataset_fingerprint": "9ab08e862f91c55db32f",
   "champion_id": "champ-93e379335cc8",
   "generation": 3,
@@ -52,7 +52,7 @@
   "best_selection_exact_nll": 6.912934966579041,
   "improvement_vs_previous_best": -6.190644874237705e-05,
   "improved_best": false,
-  "stagnation_count": 4,
+  "stagnation_count": 5,
   "replay_version": "v4-champion-pool-text-v1",
   "skipped": false,
   "text_report": {
