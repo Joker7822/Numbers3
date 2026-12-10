@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T09:17:44+09:00",
-  "dataset_fingerprint": "6ebfe16c90531abd900a",
-  "latest_issue": 7131,
-  "evaluated_draws": 7130,
+  "generated_at": "2026-12-10T13:26:03+09:00",
+  "dataset_fingerprint": "3e5b8ca010490a663f7f",
+  "latest_issue": 7132,
+  "evaluated_draws": 7131,
   "first_evaluated_issue": 2,
-  "last_evaluated_issue": 7131,
+  "last_evaluated_issue": 7132,
   "warmup_draws": 1,
   "refit_interval": 1000,
   "top_k": 20,
@@ -53,9 +53,9 @@
     },
     {
       "first_issue": 7002,
-      "last_issue": 7131,
-      "rows": 130,
-      "text": "historical_rounds/rounds_7002_7131.txt"
+      "last_issue": 7132,
+      "rows": 131,
+      "text": "historical_rounds/rounds_7002_7132.txt"
     }
   ],
   "skipped": false,
