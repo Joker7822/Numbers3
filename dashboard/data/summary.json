@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:46:02+09:00",
+  "generated_at": "2026-12-12T15:42:55+09:00",
   "source": "Joker7822/Numbers3 repository snapshot",
   "last_draw": {
     "issue": 7132,
@@ -385,7 +385,7 @@
     "exact_nll": 6.945579035565607,
     "random_straight_baseline": 0.001,
     "method": "past-only prequential walk-forward; frequency/Markov before 100 draws and periodic ML afterwards; causal adaptive weights",
-    "generated_at": "2026-12-11T15:45:59+09:00",
+    "generated_at": "2026-12-12T15:42:52+09:00",
     "payout_reconciliation": {
       "source_type": "third_party_public_result_archive",
       "officially_crosschecked_all_records": false,
