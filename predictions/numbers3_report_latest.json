@@ -1,47 +1,47 @@
 {
-  "generated_at": "2026-12-15T17:19:34+09:00",
+  "generated_at": "2026-12-16T00:00:42+09:00",
   "generation": 3,
   "champion_generation": 3,
   "champion_id": "champ-93e379335cc8",
   "config_id": "pool-90c3165cf721",
   "primary_config_id": "20fc1e094187",
-  "dataset_fingerprint": "a7713dee5a1df4ee",
+  "dataset_fingerprint": "66340467b7c43dff",
   "dataset": {
-    "rows": 7135,
+    "rows": 7136,
     "first_draw_date": "1994-10-07",
-    "last_draw_date": "2026-12-14",
-    "last_issue": "第7135回",
-    "last_number": "568",
-    "model_next_weekday_candidate": "2026-12-15"
+    "last_draw_date": "2026-12-15",
+    "last_issue": "第7136回",
+    "last_number": "606",
+    "model_next_weekday_candidate": "2026-12-16"
   },
   "validation": {
     "draws": 700,
     "calibration_draws": 300,
-    "period_start": "2024-03-29",
-    "period_end": "2026-12-14",
+    "period_start": "2024-04-01",
+    "period_end": "2026-12-15",
     "model_logloss": {
-      "frequency": 2.3141775018535227,
-      "markov": 2.3146066876564935,
-      "logreg": 2.448720008291797,
-      "extra_trees": 2.3073228430716286
+      "frequency": 2.313451803121466,
+      "markov": 2.3139298766703082,
+      "logreg": 2.4490330510046223,
+      "extra_trees": 2.305211595320951
     },
-    "ensemble_logloss": 2.3043612491176697,
+    "ensemble_logloss": 2.3042418046240263,
     "uniform_logloss": 2.302585092994046,
-    "logloss_improvement_vs_uniform": -0.0017761561236238066,
-    "exact_nll": 6.912402274225562,
+    "logloss_improvement_vs_uniform": -0.0016567116299803786,
+    "exact_nll": 6.9120624090744744,
     "uniform_exact_nll": 6.907755278982137,
-    "exact_nll_improvement_vs_uniform": -0.0046469952434256,
+    "exact_nll_improvement_vs_uniform": -0.00430713009233763,
     "top1_straight_hit_rate": 0.002857142857142857,
-    "top20_straight_hit_rate": 0.03428571428571429,
+    "top20_straight_hit_rate": 0.03142857142857143,
     "uniform_expected_top1_rate": 0.001,
     "uniform_expected_top20_rate": 0.02,
     "edge_status": "not_confirmed"
   },
   "model_weights": {
-    "frequency": 0.3057960905453292,
-    "markov": 0.30415994153575315,
-    "logreg": 0.056891001262617286,
-    "extra_trees": 0.3331529666563004
+    "frequency": 0.30430483687303855,
+    "markov": 0.30249175850757887,
+    "logreg": 0.05588323101515984,
+    "extra_trees": 0.33732017360422273
   },
   "v4_config": {
     "validation_draws": 1000,
@@ -77,108 +77,108 @@
   "top_predictions": [
     {
       "rank": 1,
-      "number": "563",
-      "probability": 0.0020214303385234457
+      "number": "663",
+      "probability": 0.0018464205290661356
     },
     {
       "rank": 2,
-      "number": "663",
-      "probability": 0.001970128559189154
+      "number": "613",
+      "probability": 0.0016953635306161516
     },
     {
       "rank": 3,
-      "number": "263",
-      "probability": 0.0019070099487285667
+      "number": "669",
+      "probability": 0.0016846316524695055
     },
     {
       "rank": 4,
-      "number": "568",
-      "probability": 0.0018374213081386883
+      "number": "665",
+      "probability": 0.0016706696292163193
     },
     {
       "rank": 5,
       "number": "668",
-      "probability": 0.0017923242103026482
+      "probability": 0.0016647041180592478
     },
     {
       "rank": 6,
-      "number": "513",
-      "probability": 0.0017696082488650644
+      "number": "666",
+      "probability": 0.00165959020254062
     },
     {
       "rank": 7,
-      "number": "163",
-      "probability": 0.0017692941846690576
+      "number": "619",
+      "probability": 0.0015517259979374821
     },
     {
       "rank": 8,
-      "number": "268",
-      "probability": 0.0017368394651699722
+      "number": "603",
+      "probability": 0.0015482607124042921
     },
     {
       "rank": 9,
-      "number": "613",
-      "probability": 0.0017267977694266931
+      "number": "263",
+      "probability": 0.0015455398504086325
     },
     {
       "rank": 10,
-      "number": "213",
-      "probability": 0.0016741263414496261
+      "number": "615",
+      "probability": 0.0015393303956347977
     },
     {
       "rank": 11,
-      "number": "533",
-      "probability": 0.0016589302073600305
+      "number": "163",
+      "probability": 0.001536403440161745
     },
     {
       "rank": 12,
-      "number": "463",
-      "probability": 0.0016548687136802237
+      "number": "618",
+      "probability": 0.0015340341643870518
     },
     {
       "rank": 13,
-      "number": "863",
-      "probability": 0.0016411324562532023
+      "number": "616",
+      "probability": 0.0015294939869479423
     },
     {
       "rank": 14,
-      "number": "583",
-      "probability": 0.001638480911072847
+      "number": "683",
+      "probability": 0.0015145979288053767
     },
     {
       "rank": 15,
-      "number": "633",
-      "probability": 0.001619851729524804
+      "number": "667",
+      "probability": 0.0015049142388836487
     },
     {
       "rank": 16,
-      "number": "518",
-      "probability": 0.0016160557812122378
+      "number": "863",
+      "probability": 0.0014789290712366174
     },
     {
       "rank": 17,
-      "number": "168",
-      "probability": 0.0016157797014357096
+      "number": "633",
+      "probability": 0.0014534856866895945
     },
     {
       "rank": 18,
-      "number": "683",
-      "probability": 0.0016000919720611233
+      "number": "660",
+      "probability": 0.0014303075136078715
     },
     {
       "rank": 19,
-      "number": "618",
-      "probability": 0.0015784230050260618
+      "number": "213",
+      "probability": 0.0014282391199510267
     },
     {
       "rank": 20,
-      "number": "569",
-      "probability": 0.0015730591972868495
+      "number": "609",
+      "probability": 0.0014222993805773744
     }
   ],
   "experimental_box_recommendation": {
-    "number": "368",
-    "model_permutation_mass": 0.007963959716119672,
+    "number": "168",
+    "model_permutation_mass": 0.007676769442234712,
     "method": "maximum joint probability summed over 6 permutations",
     "digits_distinct": true,
     "status": "shadow_not_production"
