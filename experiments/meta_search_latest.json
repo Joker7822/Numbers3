@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T02:09:14+09:00",
-  "experiment_id": "exp-0117956-7be31c574f63",
+  "generated_at": "2026-12-20T02:40:02+09:00",
+  "experiment_id": "exp-0117974-620e5a2595d8",
   "strategy": "v6_stability_meta_lcb",
   "training_rows": 20000,
   "candidate_pool_size": 192,
-  "selected_config_id": "7be31c574f63",
-  "predicted_nll": 6.909733007814556,
-  "uncertainty": 0.0015252591065355481,
-  "actual_dev_nll": 6.906879076108045
+  "selected_config_id": "620e5a2595d8",
+  "predicted_nll": 6.909508158787979,
+  "uncertainty": 0.00047888180894565944,
+  "actual_dev_nll": 6.906722788413876
 }
