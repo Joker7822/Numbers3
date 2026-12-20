@@ -6,26 +6,26 @@ STATUS: DEGRADED_HISTORY
 次回予測 continuity
 --------------------------------------------------------------------------------------------
 guard: ok
-latest issue: 7138 / expected target: 7139
-generated: 2026-12-18T02:06:12+09:00
+latest issue: 7139 / expected target: 7140
+generated: 2026-12-21T01:00:34+09:00
 Champion: champ-93e379335cc8 / generation=3 / config=pool-90c3165cf721
 
 Prospective live evidence
 --------------------------------------------------------------------------------------------
-scored draws: 80 / evidence=INSUFFICIENT_LIVE_SAMPLE
-Exact NLL: 6.88586927 / uniform=6.90775528 / improvement=+0.02188601
-mean actual rank: 431.04/1000
+scored draws: 81 / evidence=INSUFFICIENT_LIVE_SAMPLE
+Exact NLL: 6.88180102 / uniform=6.90775528 / improvement=+0.02595426
+mean actual rank: 426.19/1000
 
 Virtual purchase audit
 --------------------------------------------------------------------------------------------
-scored: 80 / any-hit draws: 1
+scored: 81 / any-hit draws: 1
 直下のStraight / BOXは独立した各1口の仮想購入シナリオ。合算しません。
-straight: hits=0 stake=16,000円 return=0円 ROI=-100.0000%
-box     : hits=1 stake=16,000円 return=12,600円 ROI=-21.2500%
+straight: hits=0 stake=16,200円 return=0円 ROI=-100.0000%
+box     : hits=1 stake=16,200円 return=12,600円 ROI=-22.2222%
 
 Forecast coverage
 --------------------------------------------------------------------------------------------
-coverage: 80/84 (95.24%)
+coverage: 81/85 (95.29%)
 historical missing issues: 7059,7103,7128,7134
 過去欠番はreplayで埋めません。抽せん前に永続保存された予測だけをprospective成績として扱います。
 
