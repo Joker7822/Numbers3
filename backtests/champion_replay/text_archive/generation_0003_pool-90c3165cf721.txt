@@ -1,18 +1,18 @@
 NUMBERS3 最新モデル 全過去回再予測・照合結果
 ================================================================================================================
 report_version=replay-text-v2
-generated_at=2026-12-21T08:22:33+09:00
+generated_at=2026-12-22T05:07:54+09:00
 primary_champion=champ-93e379335cc8 generation=3
 champion_pool=pool-90c3165cf721 members=1
-latest_issue=7139 evaluated_draws=6639 audit_draws=1000
-displayed_rows=1136 omitted_all_miss_rows=5503
+latest_issue=7140 evaluated_draws=6640 audit_draws=1000
+displayed_rows=1136 omitted_all_miss_rows=5504
 display_policy=ストレートTop20・BOX20・MINI20のすべてが外れた回は各回一覧に掲載しない
 method=causal_walk_forward (第N回の予測には第N-1回以前のデータだけを使用)
 note=これは最新モデルを過去へ再適用した再予測結果であり、当時保存されたlive予測そのものではありません。
 
-SELECTION: n=5639 exact_nll=6.91313177 mean_rank=497.18 top1=0.1064% top20=2.1635% box20=9.5407% mini20=10.2855%
-AUDIT_REPORT_ONLY: n=1000 exact_nll=6.91031028 mean_rank=491.90 top1=0.0000% top20=2.5000% box20=9.6000% mini20=12.3000%
-FULL: n=6639 exact_nll=6.91270678 mean_rank=496.38 top1=0.0904% top20=2.2142% box20=9.5496% mini20=10.5889%
+SELECTION: n=5640 exact_nll=6.91315012 mean_rank=497.23 top1=0.1064% top20=2.1631% box20=9.5390% mini20=10.2837%
+AUDIT_REPORT_ONLY: n=1000 exact_nll=6.91041891 mean_rank=492.07 top1=0.0000% top20=2.5000% box20=9.6000% mini20=12.3000%
+FULL: n=6640 exact_nll=6.91273879 mean_rank=496.46 top1=0.0904% top20=2.2139% box20=9.5482% mini20=10.5873%
 
 Pool members
 ----------------------------------------------------------------------------------------------------------------
@@ -1162,7 +1162,7 @@ straight: TOP1/TOP3/TOP5/TOP10/TOP20/OUT; box20,mini20: 1=Top20内で該当 0=�
 照合件数（集計は全評価回を母数に計算）
 ----------------------------------------------------------------------------------------------------------------
 Displayed_hit_rows=1136
-Omitted_all_miss_rows=5503
+Omitted_all_miss_rows=5504
 Top1_hits=6
 Top3_hits=15
 Top5_hits=28
