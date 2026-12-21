@@ -3,33 +3,33 @@
   "champion_id": "champ-93e379335cc8",
   "config_id": "pool-90c3165cf721",
   "primary_config_id": "20fc1e094187",
-  "dataset_fingerprint": "f803947be2c498bf",
-  "last_draw_date": "2026-12-18",
+  "dataset_fingerprint": "352e1b6f7b234974",
+  "last_draw_date": "2026-12-21",
   "model_weights": {
-    "frequency": 0.3099805917035552,
-    "markov": 0.3090412837921419,
-    "logreg": 0.053485432358138595,
-    "extra_trees": 0.32749269214616433
+    "frequency": 0.3131853388916351,
+    "markov": 0.31158785287797774,
+    "logreg": 0.05281220457411841,
+    "extra_trees": 0.32241460365626873
   },
   "last_validation": {
     "draws": 700,
     "calibration_draws": 300,
-    "period_start": "2024-04-04",
-    "period_end": "2026-12-18",
+    "period_start": "2024-04-05",
+    "period_end": "2026-12-21",
     "model_logloss": {
-      "frequency": 2.3121211906393175,
-      "markov": 2.312363975889926,
-      "logreg": 2.4526892197320342,
-      "extra_trees": 2.3077247064267215
+      "frequency": 2.311333184381978,
+      "markov": 2.3117422901543883,
+      "logreg": 2.45373741166928,
+      "extra_trees": 2.3090097320638163
     },
-    "ensemble_logloss": 2.30456026663299,
+    "ensemble_logloss": 2.304310182599794,
     "uniform_logloss": 2.302585092994046,
-    "logloss_improvement_vs_uniform": -0.00197517363894395,
-    "exact_nll": 6.912992274998537,
+    "logloss_improvement_vs_uniform": -0.0017250896057481313,
+    "exact_nll": 6.91228668425387,
     "uniform_exact_nll": 6.907755278982137,
-    "exact_nll_improvement_vs_uniform": -0.005236996016400042,
+    "exact_nll_improvement_vs_uniform": -0.0045314052717335684,
     "top1_straight_hit_rate": 0.002857142857142857,
-    "top20_straight_hit_rate": 0.02857142857142857,
+    "top20_straight_hit_rate": 0.025714285714285714,
     "uniform_expected_top1_rate": 0.001,
     "uniform_expected_top20_rate": 0.02,
     "edge_status": "not_confirmed"
@@ -37,103 +37,103 @@
   "last_top_predictions": [
     {
       "rank": 1,
-      "number": "619",
-      "probability": 0.0021984500689268133
+      "number": "613",
+      "probability": 0.0018632185554255168
     },
     {
       "rank": 2,
-      "number": "689",
-      "probability": 0.0020113629168732
+      "number": "619",
+      "probability": 0.001833878706682277
     },
     {
       "rank": 3,
-      "number": "613",
-      "probability": 0.001961047800027249
+      "number": "683",
+      "probability": 0.0018137464918052254
     },
     {
       "rank": 4,
-      "number": "119",
-      "probability": 0.0018154424512119437
+      "number": "689",
+      "probability": 0.0017854714047305079
     },
     {
       "rank": 5,
-      "number": "639",
-      "probability": 0.0018146813228307338
+      "number": "612",
+      "probability": 0.001685711632332697
     },
     {
       "rank": 6,
-      "number": "683",
-      "probability": 0.0018001109100225813
+      "number": "663",
+      "probability": 0.0016799169878627326
     },
     {
       "rank": 7,
-      "number": "669",
-      "probability": 0.0017721678652230085
+      "number": "113",
+      "probability": 0.0016547923393511734
     },
     {
       "rank": 8,
-      "number": "616",
-      "probability": 0.001739066667680391
+      "number": "669",
+      "probability": 0.001654522244066375
     },
     {
       "rank": 9,
-      "number": "659",
-      "probability": 0.0016877938413877014
+      "number": "682",
+      "probability": 0.0016426814072256358
     },
     {
       "rank": 10,
-      "number": "609",
-      "probability": 0.0016760137332414477
+      "number": "119",
+      "probability": 0.001629938340385586
     },
     {
       "rank": 11,
-      "number": "189",
-      "probability": 0.0016705442370164745
+      "number": "616",
+      "probability": 0.0016145255397457656
     },
     {
       "rank": 12,
-      "number": "113",
-      "probability": 0.0016315753901555987
+      "number": "183",
+      "probability": 0.0016128841949430497
     },
     {
       "rank": 13,
-      "number": "633",
-      "probability": 0.0016309206491259684
+      "number": "617",
+      "probability": 0.0015956384667007854
     },
     {
       "rank": 14,
-      "number": "219",
-      "probability": 0.0016267224024168808
+      "number": "189",
+      "probability": 0.0015889321633202266
     },
     {
       "rank": 15,
-      "number": "019",
-      "probability": 0.0016031194987947831
+      "number": "686",
+      "probability": 0.001574078702964314
     },
     {
       "rank": 16,
-      "number": "686",
-      "probability": 0.0016025813754119175
+      "number": "687",
+      "probability": 0.001555877053746323
     },
     {
       "rank": 17,
-      "number": "663",
-      "probability": 0.0015943495453616015
+      "number": "813",
+      "probability": 0.001551673621909119
     },
     {
       "rank": 18,
       "number": "615",
-      "probability": 0.001579631696630557
+      "probability": 0.0015435604602841734
     },
     {
       "rank": 19,
-      "number": "629",
-      "probability": 0.0015782331463902964
+      "number": "819",
+      "probability": 0.0015290389938289303
     },
     {
       "rank": 20,
-      "number": "919",
-      "probability": 0.0015758139819564286
+      "number": "662",
+      "probability": 0.0015262780624043816
     }
   ],
   "champion_pool": {
@@ -148,5 +148,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-21T08:20:52+09:00"
+  "updated_at": "2026-12-22T05:05:54+09:00"
 }
