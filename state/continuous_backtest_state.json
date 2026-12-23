@@ -1,20 +1,20 @@
 {
-  "total_cycles": 122412,
-  "last_completed_at": "2026-12-24T03:08:28+09:00",
-  "last_issue": 7141,
+  "total_cycles": 122430,
+  "last_completed_at": "2026-12-24T03:38:43+09:00",
+  "last_issue": 7142,
   "mode": "evolution_engine_v6_structural_diversity",
-  "last_experiment_id": "exp-0122003-3e543d35dabb",
+  "last_experiment_id": "exp-0122021-ea290c13aa1a",
   "current_champion_id": "champ-93e379335cc8",
   "current_generation": 3,
   "champion_pool_id": "pool-90c3165cf721",
   "champion_pool_members": 1,
   "shadow_pool_candidates": 8,
-  "experiments_since_last_promotion": 116199,
+  "experiments_since_last_promotion": 116217,
   "search_mode": "structural",
   "meta_search_strategy": "v6_stability_meta_lcb",
   "meta_model_rows": 20000,
   "structural_model_version": "pairwise-regime-v6",
-  "replay_selection_exact_nll": 6.913159367739307,
+  "replay_selection_exact_nll": 6.913148581839382,
   "replay_best_selection_exact_nll": 6.912934966579041,
-  "replay_stagnation_count": 20
+  "replay_stagnation_count": 21
 }
