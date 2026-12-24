@@ -1,18 +1,18 @@
 NUMBERS3 最新モデル 全過去回再予測・照合結果
 ================================================================================================================
 report_version=replay-text-v2
-generated_at=2026-12-24T09:11:57+09:00
+generated_at=2026-12-25T02:39:05+09:00
 primary_champion=champ-93e379335cc8 generation=3
 champion_pool=pool-90c3165cf721 members=1
-latest_issue=7142 evaluated_draws=6642 audit_draws=1000
-displayed_rows=1136 omitted_all_miss_rows=5506
+latest_issue=7143 evaluated_draws=6643 audit_draws=1000
+displayed_rows=1137 omitted_all_miss_rows=5506
 display_policy=ストレートTop20・BOX20・MINI20のすべてが外れた回は各回一覧に掲載しない
 method=causal_walk_forward (第N回の予測には第N-1回以前のデータだけを使用)
 note=これは最新モデルを過去へ再適用した再予測結果であり、当時保存されたlive予測そのものではありません。
 
-SELECTION: n=5642 exact_nll=6.91314858 mean_rank=497.23 top1=0.1063% top20=2.1624% box20=9.5356% mini20=10.2800%
-AUDIT_REPORT_ONLY: n=1000 exact_nll=6.91030272 mean_rank=492.01 top1=0.0000% top20=2.5000% box20=9.6000% mini20=12.3000%
-FULL: n=6642 exact_nll=6.91272012 mean_rank=496.44 top1=0.0903% top20=2.2132% box20=9.5453% mini20=10.5842%
+SELECTION: n=5643 exact_nll=6.91316157 mean_rank=497.26 top1=0.1063% top20=2.1620% box20=9.5339% mini20=10.2782%
+AUDIT_REPORT_ONLY: n=1000 exact_nll=6.91001651 mean_rank=491.38 top1=0.0000% top20=2.5000% box20=9.6000% mini20=12.4000%
+FULL: n=6643 exact_nll=6.91268813 mean_rank=496.38 top1=0.0903% top20=2.2129% box20=9.5439% mini20=10.5976%
 
 Pool members
 ----------------------------------------------------------------------------------------------------------------
@@ -1158,10 +1158,11 @@ straight: TOP1/TOP3/TOP5/TOP10/TOP20/OUT; box20,mini20: 1=Top20内で該当 0=�
 0007131 2026-12-08 AUDIT pred=233 actual=153 rank=0181 straight=OUT   box20=0 mini20=1 nll=6.81457080 refit=0007000
 0007132 2026-12-09 AUDIT pred=619 actual=763 rank=0048 straight=OUT   box20=0 mini20=1 nll=6.72400675 refit=0007000
 0007137 2026-12-16 AUDIT pred=663 actual=183 rank=0093 straight=OUT   box20=0 mini20=1 nll=6.72812681 refit=0007000
+0007143 2026-12-24 AUDIT pred=619 actual=039 rank=0076 straight=OUT   box20=0 mini20=1 nll=6.70023950 refit=0007000
 
 照合件数（集計は全評価回を母数に計算）
 ----------------------------------------------------------------------------------------------------------------
-Displayed_hit_rows=1136
+Displayed_hit_rows=1137
 Omitted_all_miss_rows=5506
 Top1_hits=6
 Top3_hits=15
@@ -1169,7 +1170,7 @@ Top5_hits=28
 Top10_hits=64
 Top20_hits=147
 BOX20_hits=634
-MINI20_hits=703
+MINI20_hits=704
 
 重要: 全口外れは表示だけ省略します。NLL・的中率などの集計からは除外しません。
 重要: AUDIT_REPORT_ONLYは探索・昇格・Pool重み決定には使用しません。
