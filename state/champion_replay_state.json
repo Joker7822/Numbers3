@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:39:05+09:00",
+  "generated_at": "2026-12-25T09:07:50+09:00",
   "dataset_fingerprint": "660f6c8eefba9732179e",
   "champion_id": "champ-93e379335cc8",
   "generation": 3,
@@ -12,22 +12,22 @@
   "audit_draws": 1000,
   "selection": {
     "n": 5643,
-    "exact_nll": 6.913161571549589,
-    "digit_nll": 2.304440678652809,
-    "mean_rank": 497.2647527910686,
+    "exact_nll": 6.913177701158754,
+    "digit_nll": 2.3044456762834518,
+    "mean_rank": 497.37426900584796,
     "top1_rate": 0.001063264221158958,
-    "top3_rate": 0.002126528442317916,
+    "top3_rate": 0.001949317738791423,
     "top5_rate": 0.004253056884635832,
     "top10_rate": 0.009923799397483607,
     "top20_rate": 0.021619705830232146,
-    "box20_rate": 0.09533935849725324,
-    "mini20_rate": 0.10278220804536595
+    "box20_rate": 0.09551656920077972,
+    "mini20_rate": 0.10331384015594541
   },
   "audit_report_only": {
     "n": 1000,
-    "exact_nll": 6.910016511444841,
-    "digit_nll": 2.3034328086409586,
-    "mean_rank": 491.375,
+    "exact_nll": 6.910031181495955,
+    "digit_nll": 2.3034381107119493,
+    "mean_rank": 491.402,
     "top1_rate": 0.0,
     "top3_rate": 0.003,
     "top5_rate": 0.004,
@@ -38,21 +38,21 @@
   },
   "full": {
     "n": 6643,
-    "exact_nll": 6.912688131822845,
-    "digit_nll": 2.30428895954821,
-    "mean_rank": 496.3781424055397,
+    "exact_nll": 6.91270404171832,
+    "digit_nll": 2.304294003007597,
+    "mean_rank": 496.47523709167547,
     "top1_rate": 0.0009032063826584374,
-    "top3_rate": 0.0022580159566460934,
+    "top3_rate": 0.002107481559536354,
     "top5_rate": 0.004214963119072708,
     "top10_rate": 0.009634201415023334,
     "top20_rate": 0.022128556375131718,
-    "box20_rate": 0.09543880776757489,
-    "mini20_rate": 0.10597621556525666
+    "box20_rate": 0.09558934216468463,
+    "mini20_rate": 0.10642781875658588
   },
   "best_selection_exact_nll": 6.912934966579041,
-  "improvement_vs_previous_best": -0.00022660497054793893,
+  "improvement_vs_previous_best": -0.00024273457971357715,
   "improved_best": false,
-  "stagnation_count": 23,
+  "stagnation_count": 24,
   "replay_version": "v4-champion-pool-text-v1",
   "skipped": false,
   "text_report": {
@@ -60,7 +60,7 @@
     "latest_path": "backtests/champion_replay/latest_results.txt",
     "archive_path": "backtests/champion_replay/text_archive/generation_0003_pool-90c3165cf721.txt",
     "evaluated_rows": 6643,
-    "displayed_rows": 1137,
-    "omitted_all_miss_rows": 5506
+    "displayed_rows": 1141,
+    "omitted_all_miss_rows": 5502
   }
 }
