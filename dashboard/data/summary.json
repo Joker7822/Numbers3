@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:40:58+09:00",
+  "generated_at": "2026-12-26T04:27:22+09:00",
   "source": "Joker7822/Numbers3 repository snapshot",
   "last_draw": {
     "issue": 7143,
@@ -385,7 +385,7 @@
     "exact_nll": 6.9454726862619784,
     "random_straight_baseline": 0.001,
     "method": "past-only prequential walk-forward; frequency/Markov before 100 draws and periodic ML afterwards; causal adaptive weights",
-    "generated_at": "2026-12-25T04:40:55+09:00",
+    "generated_at": "2026-12-26T04:27:18+09:00",
     "payout_reconciliation": {
       "source_type": "third_party_public_result_archive",
       "officially_crosschecked_all_records": false,
@@ -520,119 +520,119 @@
   },
   "forecast": {
     "target_issue": 7144,
-    "generated_at": "2026-12-25T02:36:35+09:00",
+    "generated_at": "2026-12-25T09:05:21+09:00",
     "top_predictions": [
       {
         "rank": 1,
         "number": "119",
-        "probability": 0.002276317079674707
+        "probability": 0.0022762873623296755
       },
       {
         "rank": 2,
         "number": "619",
-        "probability": 0.00226705004724083
+        "probability": 0.002266990761188876
       },
       {
         "rank": 3,
         "number": "189",
-        "probability": 0.0021753967302604324
+        "probability": 0.0021753627447333762
       },
       {
         "rank": 4,
         "number": "689",
-        "probability": 0.002166656198507071
+        "probability": 0.002166594355375748
       },
       {
         "rank": 5,
         "number": "139",
-        "probability": 0.002103390023532579
+        "probability": 0.0021033468315434668
       },
       {
         "rank": 6,
         "number": "639",
-        "probability": 0.0020950251502099885
+        "probability": 0.0020949553537345637
       },
       {
         "rank": 7,
         "number": "169",
-        "probability": 0.0020083879841260232
+        "probability": 0.002008350073758787
       },
       {
         "rank": 8,
         "number": "669",
-        "probability": 0.00200051873570652
+        "probability": 0.002000455782939739
       },
       {
         "rank": 9,
         "number": "019",
-        "probability": 0.0019333411949968684
+        "probability": 0.001933277916179367
       },
       {
         "rank": 10,
         "number": "089",
-        "probability": 0.0018519068070240593
+        "probability": 0.001851842317037399
       },
       {
         "rank": 11,
         "number": "419",
-        "probability": 0.0018409825051647008
+        "probability": 0.0018409482055651413
       },
       {
         "rank": 12,
         "number": "219",
-        "probability": 0.0018115743415558444
+        "probability": 0.0018115478537627488
       },
       {
         "rank": 13,
         "number": "039",
-        "probability": 0.0017938033410099894
+        "probability": 0.0017937330154809143
       },
       {
         "rank": 14,
         "number": "179",
-        "probability": 0.0017727724018437169
+        "probability": 0.0017727315740157766
       },
       {
         "rank": 15,
         "number": "679",
-        "probability": 0.0017661323580903856
+        "probability": 0.0017660704458369394
       },
       {
         "rank": 16,
         "number": "489",
-        "probability": 0.0017647954186764971
+        "probability": 0.001764758571087526
       },
       {
         "rank": 17,
         "number": "289",
-        "probability": 0.0017370580615812961
+        "probability": 0.0017370286805662189
       },
       {
         "rank": 18,
         "number": "069",
-        "probability": 0.0017171445404792485
+        "probability": 0.0017170805785335242
       },
       {
         "rank": 19,
         "number": "439",
-        "probability": 0.0017104359042173665
+        "probability": 0.001710392587512949
       },
       {
         "rank": 20,
         "number": "519",
-        "probability": 0.0017089212454900605
+        "probability": 0.00170890267164993
       }
     ],
     "edge_status": "not_confirmed",
     "model_weights": {
-      "frequency": 0.3118455187205496,
-      "markov": 0.31814138507276535,
-      "logreg": 0.054037393520653766,
-      "extra_trees": 0.3159757026860312
+      "frequency": 0.31187058734712997,
+      "markov": 0.3181669598112284,
+      "logreg": 0.05404173747672161,
+      "extra_trees": 0.31592071536491995
     },
     "experimental_box_recommendation": {
       "number": "169",
-      "model_permutation_mass": 0.007961817848566973,
+      "model_permutation_mass": 0.007961740089278349,
       "method": "maximum joint probability summed over 6 permutations",
       "digits_distinct": true,
       "status": "shadow_not_production"
