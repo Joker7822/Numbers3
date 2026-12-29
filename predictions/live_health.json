@@ -4,47 +4,47 @@
   "status_reason": "current forecast is safe, but historical live forecast gaps remain",
   "continuity": {
     "status": "ok",
-    "latest_issue": 7145,
-    "expected_target_issue": 7146,
+    "latest_issue": 7146,
+    "expected_target_issue": 7147,
     "valid_forecasts": 1,
-    "latest_generated_at": "2026-12-29T06:25:29+09:00",
+    "latest_generated_at": "2026-12-30T03:34:05+09:00",
     "champion_id": "champ-93e379335cc8",
     "generation": 3,
     "config_id": "pool-90c3165cf721",
-    "target_date_candidate": "2026-12-29",
+    "target_date_candidate": "2026-12-30",
     "policy": "source issue matches latest draw; 1000 finite probabilities; generated before 18:30 JST candidate-date cutoff"
   },
   "live": {
-    "scored_draws": 87,
-    "exact_nll": 6.886248441077688,
+    "scored_draws": 88,
+    "exact_nll": 6.884673991595812,
     "uniform_exact_nll": 6.907755278982137,
-    "nll_improvement_vs_uniform": 0.021506837904448517,
-    "mean_actual_rank": 437.2758620689655,
+    "nll_improvement_vs_uniform": 0.023081287386324867,
+    "mean_actual_rank": 434.28409090909093,
     "evidence_status": "INSUFFICIENT_LIVE_SAMPLE"
   },
   "purchase": {
-    "scored_draws": 87,
+    "scored_draws": 88,
     "any_hit_draws": 1,
-    "total_stake": 17400.0,
+    "total_stake": 17600.0,
     "total_return": 0.0,
-    "total_profit": -17400.0,
+    "total_profit": -17600.0,
     "total_roi": -1.0,
     "total_basis": "straight_only_legacy_alias_not_combined_with_box",
     "purchase_policy": "independent_one_ticket_straight_vs_box",
     "modes": {
       "straight": {
         "hit_draws": 0,
-        "stake": 17400.0,
+        "stake": 17600.0,
         "return": 0.0,
-        "profit": -17400.0,
+        "profit": -17600.0,
         "roi": -1.0
       },
       "box": {
         "hit_draws": 1,
-        "stake": 17400.0,
+        "stake": 17600.0,
         "return": 12600.0,
-        "profit": -4800.0,
-        "roi": -0.27586206896551724
+        "profit": -5000.0,
+        "roi": -0.2840909090909091
       },
       "set": {
         "hit_draws": 0,
@@ -63,7 +63,7 @@
     }
   },
   "coverage": {
-    "scored_live_draws": 87,
+    "scored_live_draws": 88,
     "missing_issues": [
       7059,
       7103,
@@ -71,8 +71,8 @@
       7134
     ],
     "missing_count": 4,
-    "prospective_opportunities": 91,
-    "coverage_rate": 0.9560439560439561,
+    "prospective_opportunities": 92,
+    "coverage_rate": 0.9565217391304348,
     "note": "Historical missing issues are not backfilled from replay because that would contaminate prospective evaluation."
   }
 }

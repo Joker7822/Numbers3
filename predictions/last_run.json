@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T11:54:14+09:00",
+  "generated_at": "2026-12-30T03:34:05+09:00",
   "generation": 3,
-  "source_last_issue": "第7145回",
-  "target_issue": 7146,
-  "prediction_appended": false,
-  "history_rows": 1760,
+  "source_last_issue": "第7146回",
+  "target_issue": 7147,
+  "prediction_appended": true,
+  "history_rows": 1780,
   "edge_status": "not_confirmed"
 }
