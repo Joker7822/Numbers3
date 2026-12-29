@@ -1,18 +1,31 @@
 {
-  "generated_at": "2026-12-29T08:31:06+09:00",
+  "generated_at": "2026-12-30T05:57:57+09:00",
   "source": "Joker7822/Numbers3 repository snapshot",
   "last_draw": {
-    "issue": 7145,
-    "date": "2026-12-28",
-    "number": "477"
+    "issue": 7146,
+    "date": "2026-12-29",
+    "number": "115"
   },
   "period": {
-    "start": "2026-11-28",
-    "end": "2026-12-28",
-    "draws": 21,
+    "start": "2026-11-29",
+    "end": "2026-12-29",
+    "draws": 22,
     "definition": "last confirmed draw date minus one calendar month (inclusive)"
   },
   "recent_draws": [
+    {
+      "issue": 7146,
+      "date": "2026-12-29",
+      "actual": "115",
+      "walkforward_top1": "680",
+      "walkforward_hit": false,
+      "walkforward_box": "680",
+      "walkforward_box_hit": false,
+      "live_top1": "639",
+      "live_hit": false,
+      "live_box": "639",
+      "live_box_hit": false
+    },
     {
       "issue": 7145,
       "date": "2026-12-28",
@@ -290,7 +303,7 @@
   "digit_counts": [
     [
       2,
-      4,
+      5,
       0,
       2,
       2,
@@ -302,7 +315,7 @@
     ],
     [
       1,
-      4,
+      5,
       1,
       3,
       0,
@@ -318,7 +331,7 @@
       1,
       5,
       2,
-      2,
+      3,
       2,
       1,
       3,
@@ -328,38 +341,38 @@
   "walkforward_from_second": {
     "available": true,
     "first_issue": 2,
-    "last_issue": 7145,
-    "draws": 7144,
+    "last_issue": 7146,
+    "draws": 7145,
     "straight": {
       "available": true,
-      "draws": 7144,
+      "draws": 7145,
       "hits": 10,
-      "hit_rate": 0.0013997760358342665,
+      "hit_rate": 0.0013995801259622112,
       "tickets_per_draw": 1,
       "price_yen": 200,
-      "stake": 1428800.0,
+      "stake": 1429000.0,
       "return": 848000.0,
-      "profit": -580800.0,
-      "roi": -0.406494960806271,
+      "profit": -581000.0,
+      "roi": -0.4065780265920224,
       "missing_payouts": 0
     },
     "box": {
       "available": true,
-      "draws": 7144,
+      "draws": 7145,
       "hits": 45,
-      "hit_rate": 0.006298992161254199,
+      "hit_rate": 0.006298110566829951,
       "tickets_per_draw": 1,
       "price_yen": 200,
-      "stake": 1428800.0,
+      "stake": 1429000.0,
       "return": 740700.0,
-      "profit": -688100.0,
-      "roi": -0.48159294512877937,
+      "profit": -688300.0,
+      "roi": -0.481665500349895,
       "missing_payouts": 0
     },
-    "exact_nll": 6.945484289245151,
+    "exact_nll": 6.945450903400525,
     "random_straight_baseline": 0.001,
     "method": "past-only prequential walk-forward; frequency/Markov before 100 draws and periodic ML afterwards; causal adaptive weights",
-    "generated_at": "2026-12-29T08:31:04+09:00",
+    "generated_at": "2026-12-30T05:57:54+09:00",
     "payout_reconciliation": {
       "source_type": "third_party_public_result_archive",
       "officially_crosschecked_all_records": false,
@@ -374,35 +387,35 @@
   },
   "previous_walkforward": {
     "first_issue": 501,
-    "draws": 6645
+    "draws": 6646
   },
   "live": {
     "available": true,
-    "draws": 87,
+    "draws": 88,
     "straight": {
       "available": true,
-      "draws": 87,
+      "draws": 88,
       "hits": 0,
       "hit_rate": 0.0,
       "tickets_per_draw": 1,
       "price_yen": 200,
-      "stake": 17400.0,
+      "stake": 17600.0,
       "return": 0.0,
-      "profit": -17400.0,
+      "profit": -17600.0,
       "roi": -1.0,
       "missing_payouts": 0
     },
     "box": {
       "available": true,
-      "draws": 87,
+      "draws": 88,
       "hits": 1,
-      "hit_rate": 0.011494252873563218,
+      "hit_rate": 0.011363636363636364,
       "tickets_per_draw": 1,
       "price_yen": 200,
-      "stake": 17400.0,
+      "stake": 17600.0,
       "return": 12600.0,
-      "profit": -4800.0,
-      "roi": -0.27586206896551724,
+      "profit": -5000.0,
+      "roi": -0.2840909090909091,
       "missing_payouts": 0
     },
     "missing_issues": [
@@ -415,13 +428,13 @@
   "box_shadows": {
     "historical": {
       "available": true,
-      "draws": 7144,
+      "draws": 7145,
       "retrospective_policy_design": true,
       "production_policy_unchanged": true,
       "modes": {
         "baseline": {
           "hits": 45,
-          "hit_rate": 0.006298992161254199,
+          "hit_rate": 0.006298110566829951,
           "delta_hits_vs_baseline": 0,
           "baseline_only": 0,
           "challenger_only": 0,
@@ -429,7 +442,7 @@
         },
         "mass": {
           "hits": 48,
-          "hit_rate": 0.006718924972004479,
+          "hit_rate": 0.0067179846046186145,
           "delta_hits_vs_baseline": 3,
           "baseline_only": 39,
           "challenger_only": 42,
@@ -437,7 +450,7 @@
         },
         "unique": {
           "hits": 48,
-          "hit_rate": 0.006718924972004479,
+          "hit_rate": 0.0067179846046186145,
           "delta_hits_vs_baseline": 3,
           "baseline_only": 39,
           "challenger_only": 42,
@@ -445,7 +458,7 @@
         }
       },
       "recent_5000_plus": {
-        "draws": 2146,
+        "draws": 2147,
         "baseline_hits": 15,
         "mass_hits": 11,
         "unique_hits": 11
@@ -453,13 +466,13 @@
     },
     "archived_pre_draw": {
       "available": true,
-      "draws": 87,
+      "draws": 88,
       "retrospective_policy_design": true,
       "production_policy_unchanged": true,
       "modes": {
         "baseline": {
           "hits": 1,
-          "hit_rate": 0.011494252873563218,
+          "hit_rate": 0.011363636363636364,
           "delta_hits_vs_baseline": 0,
           "baseline_only": 0,
           "challenger_only": 0,
@@ -467,7 +480,7 @@
         },
         "mass": {
           "hits": 1,
-          "hit_rate": 0.011494252873563218,
+          "hit_rate": 0.011363636363636364,
           "delta_hits_vs_baseline": 0,
           "baseline_only": 0,
           "challenger_only": 0,
@@ -475,7 +488,7 @@
         },
         "unique": {
           "hits": 1,
-          "hit_rate": 0.011494252873563218,
+          "hit_rate": 0.011363636363636364,
           "delta_hits_vs_baseline": 0,
           "baseline_only": 0,
           "challenger_only": 0,
@@ -483,7 +496,7 @@
         }
       },
       "recent_5000_plus": {
-        "draws": 87,
+        "draws": 88,
         "baseline_hits": 1,
         "mass_hits": 1,
         "unique_hits": 1
@@ -493,120 +506,120 @@
     "existing_purchase_policy_unchanged": true
   },
   "forecast": {
-    "target_issue": 7146,
-    "generated_at": "2026-12-29T06:25:29+09:00",
+    "target_issue": 7147,
+    "generated_at": "2026-12-30T03:34:05+09:00",
     "top_predictions": [
       {
         "rank": 1,
-        "number": "639",
-        "probability": 0.0017630425175066452
+        "number": "115",
+        "probability": 0.001786458585712354
       },
       {
         "rank": 2,
-        "number": "689",
-        "probability": 0.0016888166886050505
+        "number": "119",
+        "probability": 0.0017624144414281756
       },
       {
         "rank": 3,
-        "number": "139",
-        "probability": 0.001663936075444198
+        "number": "415",
+        "probability": 0.0017619394484067565
       },
       {
         "rank": 4,
-        "number": "633",
-        "probability": 0.0016360483664204974
+        "number": "419",
+        "probability": 0.0017383535712457076
       },
       {
         "rank": 5,
-        "number": "039",
-        "probability": 0.0016320827920733806
+        "number": "815",
+        "probability": 0.0017199197713366685
       },
       {
         "rank": 6,
-        "number": "839",
-        "probability": 0.001603358022446918
+        "number": "819",
+        "probability": 0.0016971192495609142
       },
       {
         "rank": 7,
-        "number": "189",
-        "probability": 0.0015955344826309456
+        "number": "615",
+        "probability": 0.0016847509732575165
       },
       {
         "rank": 8,
-        "number": "683",
-        "probability": 0.001569285664056109
+        "number": "113",
+        "probability": 0.0016669197785227727
       },
       {
         "rank": 9,
-        "number": "089",
-        "probability": 0.0015655531365295907
+        "number": "619",
+        "probability": 0.001662607762696214
       },
       {
         "rank": 10,
-        "number": "669",
-        "probability": 0.0015625222079603933
+        "number": "413",
+        "probability": 0.001644678979952196
       },
       {
         "rank": 11,
-        "number": "133",
-        "probability": 0.0015469067025048182
+        "number": "715",
+        "probability": 0.001634290189319814
       },
       {
         "rank": 12,
-        "number": "539",
-        "probability": 0.001539211894279161
+        "number": "719",
+        "probability": 0.0016130900999620744
       },
       {
         "rank": 13,
-        "number": "889",
-        "probability": 0.0015385164492962217
+        "number": "813",
+        "probability": 0.0016065638064014876
       },
       {
         "rank": 14,
-        "number": "033",
-        "probability": 0.0015182561463778698
+        "number": "613",
+        "probability": 0.0015746629224389376
       },
       {
         "rank": 15,
-        "number": "619",
-        "probability": 0.0015058515552006367
+        "number": "515",
+        "probability": 0.0015722280161039198
       },
       {
         "rank": 16,
-        "number": "630",
-        "probability": 0.0015056931788219577
+        "number": "519",
+        "probability": 0.0015521878800194263
       },
       {
         "rank": 17,
-        "number": "439",
-        "probability": 0.0014934635264989542
+        "number": "015",
+        "probability": 0.0015417824123735466
       },
       {
         "rank": 18,
-        "number": "833",
-        "probability": 0.0014924195437634401
+        "number": "713",
+        "probability": 0.0015288909967270316
       },
       {
         "rank": 19,
-        "number": "183",
-        "probability": 0.0014853826313045416
+        "number": "019",
+        "probability": 0.0015223113101445087
       },
       {
         "rank": 20,
-        "number": "169",
-        "probability": 0.0014791498794886906
+        "number": "116",
+        "probability": 0.0015169425823065724
       }
     ],
     "edge_status": "not_confirmed",
     "model_weights": {
-      "frequency": 0.3048488275427028,
-      "markov": 0.3082151061535486,
-      "logreg": 0.05460407356399566,
-      "extra_trees": 0.33233199273975295
+      "frequency": 0.30743458579719585,
+      "markov": 0.30939455305401753,
+      "logreg": 0.05348804985614748,
+      "extra_trees": 0.3296828112926391
     },
     "experimental_box_recommendation": {
-      "number": "368",
-      "model_permutation_mass": 0.007642661956779828,
+      "number": "156",
+      "model_permutation_mass": 0.00722150364804997,
       "method": "maximum joint probability summed over 6 permutations",
       "digits_distinct": true,
       "status": "shadow_not_production"
