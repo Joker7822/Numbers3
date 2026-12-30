@@ -1,18 +1,18 @@
 NUMBERS3 最新モデル 全過去回再予測・照合結果
 ================================================================================================================
 report_version=replay-text-v2
-generated_at=2026-12-30T10:21:05+09:00
+generated_at=2026-12-31T03:22:04+09:00
 primary_champion=champ-93e379335cc8 generation=3
 champion_pool=pool-90c3165cf721 members=1
-latest_issue=7146 evaluated_draws=6646 audit_draws=1000
-displayed_rows=1137 omitted_all_miss_rows=5509
+latest_issue=7147 evaluated_draws=6647 audit_draws=1000
+displayed_rows=1137 omitted_all_miss_rows=5510
 display_policy=ストレートTop20・BOX20・MINI20のすべてが外れた回は各回一覧に掲載しない
 method=causal_walk_forward (第N回の予測には第N-1回以前のデータだけを使用)
 note=これは最新モデルを過去へ再適用した再予測結果であり、当時保存されたlive予測そのものではありません。
 
-SELECTION: n=5646 exact_nll=6.91320616 mean_rank=497.42 top1=0.1063% top20=2.1608% box20=9.5466% mini20=10.2728%
-AUDIT_REPORT_ONLY: n=1000 exact_nll=6.90976472 mean_rank=490.57 top1=0.0000% top20=2.5000% box20=9.5000% mini20=12.4000%
-FULL: n=6646 exact_nll=6.91268833 mean_rank=496.39 top1=0.0903% top20=2.2119% box20=9.5396% mini20=10.5928%
+SELECTION: n=5647 exact_nll=6.91319854 mean_rank=497.39 top1=0.1063% top20=2.1604% box20=9.5626% mini20=10.2709%
+AUDIT_REPORT_ONLY: n=1000 exact_nll=6.90970974 mean_rank=490.44 top1=0.0000% top20=2.5000% box20=9.4000% mini20=12.4000%
+FULL: n=6647 exact_nll=6.91267367 mean_rank=496.34 top1=0.0903% top20=2.2115% box20=9.5381% mini20=10.5912%
 
 Pool members
 ----------------------------------------------------------------------------------------------------------------
@@ -973,7 +973,7 @@ straight: TOP1/TOP3/TOP5/TOP10/TOP20/OUT; box20,mini20: 1=Top20内で該当 0=�
 0006127 2023-01-18 SEL   pred=653 actual=963 rank=0071 straight=OUT   box20=1 mini20=0 nll=6.72144812 refit=0006000
 0006138 2023-02-02 SEL   pred=655 actual=596 rank=0985 straight=OUT   box20=1 mini20=0 nll=7.13140900 refit=0006000
 0006145 2023-02-13 SEL   pred=740 actual=309 rank=0750 straight=OUT   box20=1 mini20=0 nll=6.97052411 refit=0006000
-0006147 2023-02-15 AUDIT pred=699 actual=268 rank=0288 straight=OUT   box20=1 mini20=0 nll=6.87021289 refit=0006000
+0006147 2023-02-15 SEL   pred=699 actual=268 rank=0288 straight=OUT   box20=1 mini20=0 nll=6.87021289 refit=0006000
 0006149 2023-02-17 AUDIT pred=958 actual=986 rank=0273 straight=OUT   box20=1 mini20=0 nll=6.85136435 refit=0006000
 0006150 2023-02-20 AUDIT pred=690 actual=800 rank=0313 straight=OUT   box20=0 mini20=1 nll=6.86500329 refit=0006000
 0006153 2023-02-23 AUDIT pred=610 actual=909 rank=0164 straight=OUT   box20=0 mini20=1 nll=6.79896060 refit=0006000
@@ -1163,7 +1163,7 @@ straight: TOP1/TOP3/TOP5/TOP10/TOP20/OUT; box20,mini20: 1=Top20内で該当 0=�
 照合件数（集計は全評価回を母数に計算）
 ----------------------------------------------------------------------------------------------------------------
 Displayed_hit_rows=1137
-Omitted_all_miss_rows=5509
+Omitted_all_miss_rows=5510
 Top1_hits=6
 Top3_hits=15
 Top5_hits=28
