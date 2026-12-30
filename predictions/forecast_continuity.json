@@ -1,12 +1,12 @@
 {
   "status": "ok",
-  "latest_issue": 7146,
-  "expected_target_issue": 7147,
+  "latest_issue": 7147,
+  "expected_target_issue": 7148,
   "valid_forecasts": 1,
-  "latest_generated_at": "2026-12-30T03:34:05+09:00",
+  "latest_generated_at": "2026-12-31T03:19:58+09:00",
   "champion_id": "champ-93e379335cc8",
   "generation": 3,
   "config_id": "pool-90c3165cf721",
-  "target_date_candidate": "2026-12-30",
+  "target_date_candidate": "2026-12-31",
   "policy": "source issue matches latest draw; 1000 finite probabilities; generated before 18:30 JST candidate-date cutoff"
 }
