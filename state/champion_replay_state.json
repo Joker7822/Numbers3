@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:03:15+09:00",
+  "generated_at": "2027-01-01T03:28:59+09:00",
   "dataset_fingerprint": "0fe96f728c7216ed6cc6",
   "champion_id": "champ-93e379335cc8",
   "generation": 3,
@@ -39,7 +39,7 @@
   "full": {
     "n": 6647,
     "exact_nll": 6.912673673527689,
-    "digit_nll": 2.3042845468367954,
+    "digit_nll": 2.304284546836795,
     "mean_rank": 496.3421092222055,
     "top1_rate": 0.0009026628554234993,
     "top3_rate": 0.0022566571385587483,
@@ -52,7 +52,7 @@
   "best_selection_exact_nll": 6.912934966579041,
   "improvement_vs_previous_best": -0.0002635754151283365,
   "improved_best": false,
-  "stagnation_count": 32,
+  "stagnation_count": 33,
   "replay_version": "v4-champion-pool-text-v1",
   "skipped": false,
   "text_report": {
