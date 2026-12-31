@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T03:19:58+09:00",
+  "generated_at": "2026-12-31T10:01:13+09:00",
   "generation": 3,
   "champion_generation": 3,
   "champion_id": "champ-93e379335cc8",
@@ -83,7 +83,7 @@
     {
       "rank": 2,
       "number": "819",
-      "probability": 0.002007698995909693
+      "probability": 0.0020076989959096937
     },
     {
       "rank": 3,
@@ -98,7 +98,7 @@
     {
       "rank": 5,
       "number": "813",
-      "probability": 0.0017939124486419105
+      "probability": 0.0017939124486419109
     },
     {
       "rank": 6,
@@ -133,7 +133,7 @@
     {
       "rank": 12,
       "number": "812",
-      "probability": 0.0016330255370050441
+      "probability": 0.0016330255370050444
     },
     {
       "rank": 13,
@@ -163,7 +163,7 @@
     {
       "rank": 18,
       "number": "810",
-      "probability": 0.0015840286840855802
+      "probability": 0.0015840286840855804
     },
     {
       "rank": 19,
@@ -173,7 +173,7 @@
     {
       "rank": 20,
       "number": "818",
-      "probability": 0.0015667672875238198
+      "probability": 0.00156676728752382
     }
   ],
   "experimental_box_recommendation": {
