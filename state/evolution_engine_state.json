@@ -1,11 +1,11 @@
 {
-  "total_experiments": 130431,
-  "last_experiment_id": "exp-0130431-60170b1a1f22",
-  "last_completed_at": "2027-01-01T21:21:56+09:00",
+  "total_experiments": 130439,
+  "last_experiment_id": "exp-0130439-270277b98425",
+  "last_completed_at": "2027-01-01T21:41:04+09:00",
   "last_dataset_fingerprint": "0fe96f728c7216ed6cc6",
   "current_champion_id": "champ-93e379335cc8",
   "current_generation": 3,
-  "experiments_since_last_promotion": 124627,
+  "experiments_since_last_promotion": 124635,
   "search_mode": "structural",
   "eval_version": "rolling7-bootstrap-metasearch-structural-diversity-v6",
   "meta_search_strategy": "v6_stability_meta_lcb",
@@ -13,6 +13,6 @@
   "champion_pool_id": "pool-90c3165cf721",
   "champion_pool_members": 1,
   "structural_model_version": "pairwise-regime-v6",
-  "shadow_pool_candidates": 8,
+  "shadow_pool_candidates": 6,
   "active_pool_policy": "promoted-only-diversity-aware"
 }
