@@ -1,49 +1,50 @@
 NUMBERS3 Evolution Engine v6 Structural Diversity
 ================================================================================================
-実験: exp-0131318-4323dcbc15e2 / generated=2027-01-02T18:15:44+09:00
+実験: exp-0131336-30d9304b9f6d / generated=2027-01-02T18:44:45+09:00
 Champion(before): champ-93e379335cc8
-Challenger: chal-4323dcbc15e2
-判定: REJECTED
-理由: rejected: v5 rolling7/regime-stability/alpha-spending threshold not met
+Challenger: chal-30d9304b9f6d
+判定: PROMOTED
+理由: v5 rolling7 + regime stability + power calibration + confirmation seed + paired bootstrap passed; final audit unused
 search=structural / meta=v6_stability_meta_lcb / candidate_pool=192
-meta predicted NLL=6.910200523609579 / uncertainty=0.0004947430503062617
+meta predicted NLL=6.909794822802006 / uncertainty=0.0016673571858150135
 
 Rolling 7-fold development（昇格判定に使用）
 ------------------------------------------------------------------------------------------------
-Champion Exact NLL : 6.91197996
-Challenger Exact NLL: 6.90908666
-改善量: +0.00289330
-fold勝利数: 5/7 / 最大fold悪化: 0.00217982
-paired bootstrap P(Challenger better): 95.0833%
+Champion Exact NLL : 6.91268754
+Challenger Exact NLL: 6.90740921
+改善量: +0.00527833
+fold勝利数: 7/7 / 最大fold悪化: 0.00000000
+paired bootstrap P(Challenger better): 99.9167%
 必要bootstrap閾値: 99.7500%
-確認seed実行: False / pass=False
+確認seed実行: True / pass=True
 
 Final audit holdout（報告専用・昇格判定には不使用）
 ------------------------------------------------------------------------------------------------
 Champion Exact NLL : 6.90769376
-Challenger Exact NLL: 6.90662559
-差: +0.00106817
+Challenger Exact NLL: 6.90777875
+差: -0.00008499
 
 現在のPrimary Champion
 ------------------------------------------------------------------------------------------------
-ID: champ-93e379335cc8 / generation=3
-{"ar_alpha": 5.0, "autoregressive_mix": 0.0, "evolution_rate": 1.0, "feature_profile": "base", "frequency_profile": "balanced", "half_life_draws": 1500, "lr_c": 1.0, "markov_blend": 0.45, "power_beta": 1.0, "random_state": 42, "top_k": 20, "transition_window": 300, "tree_estimators": 320, "tree_min_leaf": 8, "uniform_blend": 0.5, "validation_draws": 1000, "weight_temperature": 0.08}
+ID: champ-30d9304b9f6d / generation=4
+{"ar_alpha": 10.0, "autoregressive_mix": 0.0, "evolution_rate": 0.4, "feature_profile": "base", "frequency_profile": "balanced", "half_life_draws": 2000, "interaction_alpha": 1.0, "interaction_mix": 0.0, "lr_c": 0.25, "markov_blend": 0.45, "power_beta": 1.1, "random_state": 42, "regime_mix": 0.0, "regime_window": 300, "top_k": 20, "transition_window": 300, "tree_estimators": 240, "tree_min_leaf": 4, "uniform_blend": 0.25, "validation_draws": 1000, "weight_temperature": 0.08}
 
 Champion Pool
 ------------------------------------------------------------------------------------------------
-pool_id=pool-90c3165cf721 / members=1
-- champ-93e379335cc8 cfg=20fc1e094187 weight=100.0000% dev_nll=6.909228319381661
+pool_id=pool-f1ff4788a911 / members=2
+- champ-30d9304b9f6d cfg=30d9304b9f6d weight=62.8978% dev_nll=6.907409214761526
+- champ-93e379335cc8 cfg=20fc1e094187 weight=37.1022% dev_nll=6.912687544952773
 
 注意: final auditはモデル選択・meta-search教師には使用しません。
 
 期間安定性ゲート（昇格判定に使用）
 ------------------------------------------------------------------------------------------------
-7-fold勝利条件: 5/7 (必要=5)
-early / middle / recent 改善量: +0.00250203 / +0.00009296 / +0.00628054
+7-fold勝利条件: 7/7 (必要=5)
+early / middle / recent 改善量: +0.00392866 / +0.00480149 / +0.00777968
 regime勝利数: 3/3
-recent regime改善量: +0.00628054
+recent regime改善量: +0.00777968
 worst regime regression: 0.00000000
-fold improvement std: 0.00460912
+fold improvement std: 0.00367678
 Meta-search objective: development NLL + worst-fold penalty + fold-loss penalty
 目的: 一部期間だけ強い候補ではなく、時系列区間をまたいで安定する候補を優先する。
 
