@@ -1,53 +1,53 @@
 NUMBERS3 最新予測
 ================================================================
-生成日時: 2027-01-01T10:23:16+09:00
+生成日時: 2027-01-02T18:53:09+09:00
 学習済み最終抽せん: 第7147回 / 2026-12-30 / 本数字 711
 予測対象: 第7148回
 抽せん日候補: 2026-12-31（回号を主キーに後日照合）
-Champion世代: 3
-Primary Champion ID: champ-93e379335cc8
-Champion Pool ID: pool-90c3165cf721
-Pool size: 1
+Champion世代: 4
+Primary Champion ID: champ-30d9304b9f6d
+Champion Pool ID: pool-f1ff4788a911
+Pool size: 2
 
 バックテスト
 ----------------------------------------------------------------
 検証期間: 2024-04-16 ～ 2026-12-30 / 700回
-Ensemble log loss: 2.30458082
+Ensemble log loss: 2.30346237
 Uniform log loss : 2.30258509
-差(一様 - model): -0.00199573
+差(一様 - model): -0.00087728
 優位性判定: not_confirmed
 Top1 ストレート包含率: 0.2857%
-Top20 ストレート包含率: 3.7143%
+Top20 ストレート包含率: 3.0000%
 
 モデル重み
 ----------------------------------------------------------------
-extra_trees : 32.165398%
-markov      : 31.433955%
-frequency   : 31.066364%
-logreg      : 5.334283%
+markov      : 30.849215%
+extra_trees : 30.567140%
+frequency   : 30.488462%
+logreg      : 8.095182%
 
 予測ランキング
 ----------------------------------------------------------------
-01. 619  model=0.207074%  vs_uniform=2.071x
-02. 819  model=0.200774%  vs_uniform=2.008x
-03. 119  model=0.188264%  vs_uniform=1.883x
-04. 613  model=0.184798%  vs_uniform=1.848x
-05. 813  model=0.179391%  vs_uniform=1.794x
-06. 519  model=0.176277%  vs_uniform=1.763x
-07. 719  model=0.173196%  vs_uniform=1.732x
-08. 113  model=0.168656%  vs_uniform=1.687x
-09. 419  model=0.168237%  vs_uniform=1.682x
-10. 612  model=0.168037%  vs_uniform=1.680x
-11. 019  model=0.168033%  vs_uniform=1.680x
-12. 812  model=0.163303%  vs_uniform=1.633x
-13. 610  model=0.162932%  vs_uniform=1.629x
-14. 219  model=0.162634%  vs_uniform=1.626x
-15. 618  model=0.161134%  vs_uniform=1.611x
-16. 919  model=0.161089%  vs_uniform=1.611x
-17. 616  model=0.158600%  vs_uniform=1.586x
-18. 810  model=0.158403%  vs_uniform=1.584x
-19. 513  model=0.158368%  vs_uniform=1.584x
-20. 818  model=0.156676%  vs_uniform=1.567x
+01. 619  model=0.170703%  vs_uniform=1.707x
+02. 819  model=0.167510%  vs_uniform=1.675x
+03. 613  model=0.160528%  vs_uniform=1.605x
+04. 119  model=0.160160%  vs_uniform=1.602x
+05. 813  model=0.157700%  vs_uniform=1.577x
+06. 519  model=0.153116%  vs_uniform=1.531x
+07. 113  model=0.151118%  vs_uniform=1.511x
+08. 719  model=0.149291%  vs_uniform=1.493x
+09. 612  model=0.146726%  vs_uniform=1.467x
+10. 610  model=0.145307%  vs_uniform=1.453x
+11. 219  model=0.145265%  vs_uniform=1.453x
+12. 419  model=0.144940%  vs_uniform=1.449x
+13. 513  model=0.144810%  vs_uniform=1.448x
+14. 812  model=0.144285%  vs_uniform=1.443x
+15. 019  model=0.143398%  vs_uniform=1.434x
+16. 810  model=0.142933%  vs_uniform=1.429x
+17. 713  model=0.141255%  vs_uniform=1.413x
+18. 616  model=0.140602%  vs_uniform=1.406x
+19. 618  model=0.140015%  vs_uniform=1.400x
+20. 112  model=0.138631%  vs_uniform=1.386x
 
 注意
 ----------------------------------------------------------------
@@ -58,9 +58,10 @@ logreg      : 5.334283%
 
 V4 joint評価
 ----------------------------------------------------------------
-Exact NLL: 6.91309643
+Exact NLL: 6.90975284
 Uniform Exact NLL: 6.90775528
-差(一様-model): -0.00534115
-primary uniform_blend=0.5 / power_beta=1.0 / autoregressive_mix=0.0 / feature_profile=base
+差(一様-model): -0.00199756
+primary uniform_blend=0.25 / power_beta=1.1 / autoregressive_mix=0.0 / feature_profile=base
 Champion Pool:
-  champ-93e379335cc8 weight=100.0000% dev_nll=6.909228319381661
+  champ-30d9304b9f6d weight=62.8978% dev_nll=6.907409214761526
+  champ-93e379335cc8 weight=37.1022% dev_nll=6.912687544952773
