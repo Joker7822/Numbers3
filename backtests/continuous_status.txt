@@ -1,12 +1,12 @@
 NUMBERS3 Evolution Engine v6 Structural Diversity
 ================================================================================================
-実験: exp-0131354-1380fad7c845 / generated=2027-01-02T19:15:19+09:00
+実験: exp-0131377-600e045f0b31 / generated=2027-01-02T19:45:23+09:00
 Champion(before): champ-30d9304b9f6d
-Challenger: chal-1380fad7c845
+Challenger: chal-600e045f0b31
 判定: REJECTED
 理由: rejected: v5 rolling7/regime-stability/alpha-spending threshold not met
 search=wider / meta=v6_stability_meta_lcb / candidate_pool=192
-meta predicted NLL=6.908861716115571 / uncertainty=0.00040442226616494977
+meta predicted NLL=6.908920436310162 / uncertainty=0.000330770786217646
 
 Rolling 7-fold development（昇格判定に使用）
 ------------------------------------------------------------------------------------------------
